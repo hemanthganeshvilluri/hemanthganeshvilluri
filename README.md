@@ -86,6 +86,4 @@ Built an object detection model to **identify drones in images or video streams*
 
 📧 Email: [hemanthganeshvilluri@gmail.com](mailto:hemanthganeshvilluri@gmail.com)
 
-💻 GitHub: https://github.com/hemanthganeshvilluri
-
 📱 Mobile: +91 81870 39459
